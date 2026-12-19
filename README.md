@@ -10,7 +10,7 @@ Site pessoal em **HTML, CSS e JavaScript puro**, otimizado para hospedagem na **
 - `script.js` — Renderização dinâmica a partir de `data.js`, filtros de projetos, feed do GitHub e envio do formulário.
 - `api/contact.js` — Serverless Function da Vercel para envio real de e-mail via [Resend](https://resend.com).
 - `api/github.js` — Serverless Function da Vercel que lista seus repositórios públicos recentes com cache na CDN.
-- `imagens/` — Imagens otimizadas (`eu.jpg`, `fundo.jpg`, `og-cover.jpg`, `favicon.svg`) e ícones vetoriais.
+- `imagens/` — Imagens otimizadas (`eu.jpg`, `og-cover.png`, `favicon.svg`) e ícones vetoriais. O fundo do site e dos cards é feito em CSS puro (grid geométrico).
 - `vercel.json` — Headers de segurança, URLs limpas e políticas de cache.
 
 ## Como atualizar o site (sem mexer em layout)

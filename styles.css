@@ -352,13 +352,15 @@ textarea:focus-visible,
 .hero-bg {
   position: absolute;
   inset: 0;
+  background-color: var(--bg);
   background-image:
-    radial-gradient(circle at 20% 25%, rgba(11, 90, 174, 0.22), transparent 46%),
-    linear-gradient(180deg, rgba(6, 9, 16, 0.62) 0%, rgba(6, 9, 16, 0.86) 72%, var(--bg) 100%),
-    url("imagens/fundo.jpg");
-  background-size: cover;
-  background-position: right bottom;
-  background-repeat: no-repeat;
+    radial-gradient(ellipse 60% 55% at 75% 28%, rgba(11, 90, 174, 0.22), transparent 70%),
+    radial-gradient(ellipse 48% 45% at 18% 68%, rgba(56, 189, 248, 0.1), transparent 70%),
+    linear-gradient(rgba(148, 163, 184, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.055) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 48px 48px, 48px 48px;
+  -webkit-mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.85) 68%, transparent 100%);
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.85) 68%, transparent 100%);
   pointer-events: none;
 }
 
@@ -743,14 +745,11 @@ textarea:focus-visible,
 
 .project-item {
   position: relative;
+  overflow: hidden;
   padding: 26px;
   border-radius: var(--radius);
-  background:
-    linear-gradient(155deg, rgba(14, 20, 36, 0.94) 35%, rgba(6, 9, 16, 0.82) 100%),
-    url("imagens/fundo.jpg");
-  background-size: cover;
-  background-position: right bottom;
-  border: 1px solid var(--border);
+  background: linear-gradient(180deg, rgba(15, 23, 40, 0.95) 0%, rgba(10, 15, 27, 0.98) 100%);
+  border: 1px solid rgba(148, 163, 184, 0.14);
   box-shadow: var(--shadow);
   display: flex;
   flex-direction: column;
@@ -758,10 +757,24 @@ textarea:focus-visible,
   transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
+.project-item::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent 0%, var(--primary-bright) 35%, var(--accent) 65%, transparent 100%);
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
 .project-item:hover {
   transform: translateY(-5px);
   border-color: var(--border-strong);
   box-shadow: var(--shadow-glow);
+}
+
+.project-item:hover::before {
+  opacity: 1;
 }
 
 .project-top {
