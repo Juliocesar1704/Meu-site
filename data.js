@@ -29,10 +29,10 @@ window.SITE_DATA = {
   // Sobre mim
   about: {
     paragraphs: [
-      "Tenho 20 anos e moro em Natal/RN — mais conhecida como a cidade do sol.",
-      "Sou formado técnico em informática e graduando em Redes de Computadores, atualmente no 4º período.",
-      "Estou sempre buscando aprender mais sobre tecnologia, me aprofundando em programação com Python e C e em estudos na área de cibersegurança, que pretendo seguir profissionalmente.",
-      "Nas horas vagas gosto de jogar, assistir séries, filmes e animes, ler mangás e explorar novas ferramentas. Toda hora é hora do café!"
+      "Tenho 21 anos e moro em Natal/RN — mais conhecida como a Cidade do Sol.",
+      "Sou formado em Técnico em Informática e atualmente sou graduando em Redes de Computadores.",
+      "Estou sempre buscando aprender mais sobre tecnologia, me aprofundando em programação com Python e C e em estudos na área de cibersegurança, carreira que pretendo seguir profissionalmente.",
+      "Nas horas vagas, gosto de jogar, assistir a séries, filmes e animes, ler mangás, ir à praia, sair com meus amigos e explorar novas ferramentas. Toda hora é hora do café!"
     ],
     highlights: [
       { label: "Localização", value: "Natal / RN", detail: "Cidade do Sol" },
