@@ -316,13 +316,15 @@
     grid.replaceChildren();
     DATA.technologies.forEach(function (tech) {
       const card = el("div", "tech-card reveal");
+      const iconWrap = el("div", "tech-icon-wrap");
       const img = document.createElement("img");
       img.src = tech.icon;
       img.alt = tech.name;
       img.loading = "lazy";
-      img.width = 48;
-      img.height = 48;
-      card.appendChild(img);
+      img.width = 30;
+      img.height = 30;
+      iconWrap.appendChild(img);
+      card.appendChild(iconWrap);
       card.appendChild(el("span", "tech-name", tech.name));
       card.appendChild(el("span", "tech-category", tech.category));
       grid.appendChild(card);

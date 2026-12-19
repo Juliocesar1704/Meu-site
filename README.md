@@ -30,7 +30,7 @@ Enquanto estiver vazio `""`, o botão **Currículo** abre a impressão formatada
 1. Crie uma conta gratuita no [Resend](https://resend.com) e gere uma API key.
 2. No painel do projeto na Vercel, vá em **Settings → Environment Variables** e adicione:
    - `RESEND_API_KEY` — sua chave do Resend
-   - `CONTACT_TO_EMAIL` — `juliocesarb925@gmail.com` (opcional, já é o padrão)
+   - `CONTACT_TO_EMAIL` — `juliobezerra.work@gmail.com` (opcional, já é o padrão)
    - `CONTACT_FROM_EMAIL` — remetente verificado (opcional, padrão `JC.Net <onboarding@resend.dev>`)
 3. Faça um redeploy na Vercel.
 

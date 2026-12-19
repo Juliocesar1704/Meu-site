@@ -57,7 +57,7 @@ module.exports = async function handler(req, res) {
   }
 
   const apiKey = process.env.RESEND_API_KEY;
-  const toEmail = process.env.CONTACT_TO_EMAIL || "juliocesarb925@gmail.com";
+  const toEmail = process.env.CONTACT_TO_EMAIL || "juliobezerra.work@gmail.com";
   const fromEmail = process.env.CONTACT_FROM_EMAIL || "JC.Net <onboarding@resend.dev>";
 
   if (!apiKey) {

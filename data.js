@@ -13,7 +13,7 @@ window.SITE_DATA = {
   brand: "JC.Net",
   firstName: "Júlio César",
   nickname: "JC",
-  role: "Estudante de Redes de Computadores e aspirante a programador",
+  role: "Estudante de Redes de Computadores e entusiasta de cibersegurança",
   tagline: "Redes, automação com Python, programação em C e estudos em cibersegurança.",
   availability: "Aberto a estágios e oportunidades em TI",
   location: "Natal / RN",
@@ -121,12 +121,17 @@ window.SITE_DATA = {
   // Mostrar automaticamente repositórios públicos recentes via /api/github
   showGithubFeed: true,
 
-  // Tecnologias e ferramentas (todos os ícones locais em imagens/)
+  // Tecnologias e ferramentas (todos os ícones locais em imagens/, paleta unificada)
   technologies: [
     { name: "Linux", icon: "imagens/Linux.svg", category: "Sistema" },
     { name: "Kali Linux", icon: "imagens/Kali.svg", category: "Segurança" },
-    { name: "Windows", icon: "imagens/Windows.svg", category: "Sistema" },
+    { name: "Wireshark", icon: "imagens/Wireshark.svg", category: "Redes" },
+    { name: "Nmap", icon: "imagens/Nmap.svg", category: "Redes & Sec" },
+    { name: "Metasploit", icon: "imagens/Metasploit.svg", category: "Segurança" },
+    { name: "Bash", icon: "imagens/Bash.svg", category: "Shell" },
+    { name: "VirtualBox", icon: "imagens/VirtualBox.svg", category: "Lab / VMs" },
     { name: "Docker", icon: "imagens/Docker.svg", category: "Infra" },
+    { name: "Windows", icon: "imagens/Windows.svg", category: "Sistema" },
     { name: "Python", icon: "imagens/Python.svg", category: "Linguagem" },
     { name: "Node.js", icon: "imagens/Node.svg", category: "Runtime" },
     { name: "JavaScript", icon: "imagens/JavaScript.svg", category: "Linguagem" },
@@ -138,7 +143,7 @@ window.SITE_DATA = {
 
   // Contatos e redes sociais
   contact: {
-    email: "juliocesarb925@gmail.com",
+    email: "juliobezerra.work@gmail.com",
     whatsappNumber: "5584994082394",
     whatsappDisplay: "+55 (84) 99408-2394",
     whatsappUrl: "https://wa.me/5584994082394",

@@ -949,10 +949,33 @@ textarea:focus-visible,
   transform: translateY(-4px);
 }
 
+.tech-icon-wrap {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  background: rgba(56, 189, 248, 0.08);
+  border: 1px solid rgba(56, 189, 248, 0.16);
+  display: grid;
+  place-items: center;
+  transition: background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.tech-card:hover .tech-icon-wrap {
+  background: rgba(56, 189, 248, 0.14);
+  border-color: rgba(56, 189, 248, 0.42);
+  box-shadow: 0 0 22px -6px rgba(56, 189, 248, 0.55);
+}
+
 .tech-card img {
-  width: 48px;
-  height: 48px;
+  width: 30px;
+  height: 30px;
   object-fit: contain;
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+.tech-card:hover img {
+  transform: scale(1.08);
+  filter: brightness(1.18) drop-shadow(0 0 8px rgba(56, 189, 248, 0.45));
 }
 
 .tech-name {
