@@ -83,43 +83,33 @@ window.SITE_DATA = {
     }
   ],
 
-  // Projetos em destaque (edite ou adicione novos objetos na lista)
-  // Categorias usadas no filtro: "Python", "Automação", "Jogos", "Redes"
+  // Projetos em destaque (selecionados do GitHub)
+  // Categorias usadas no filtro: "Redes", "Infra & Segurança", "Python", "Automação"
   projects: [
     {
-      title: "Extrator de dados de logs",
-      description: "Programa criado em Python para analisar e extrair informações relevantes de logs de servidores Apache e Nginx.",
-      categories: ["Python", "Redes"],
-      tech: ["Python", "Apache", "Nginx", "Logs"],
-      status: "Projeto pessoal",
-      repoUrl: "",
-      fallbackUrl: "https://github.com/Juliocesar1704?tab=repositories",
-      demoUrl: ""
-    },
-    {
-      title: "Jogo corrida do cubo",
-      description: "Jogo desenvolvido durante o 1º período da faculdade de Redes de Computadores, ainda em evolução.",
-      categories: ["Jogos"],
-      tech: ["Lógica", "Game Dev", "Em evolução"],
-      status: "Em desenvolvimento",
-      repoUrl: "",
-      fallbackUrl: "https://github.com/Juliocesar1704?tab=repositories",
-      demoUrl: ""
-    },
-    {
-      title: "Bot Hannya",
-      description: "Bot desenvolvido em Python para automatizar tarefas no Discord, com planos de expansão para outras plataformas.",
+      title: "Projeto Hannya — Bots Multiplataforma",
+      description: "Conjunto de bots em Python para Discord e Telegram, com música (YouTube, Spotify e FFmpeg), moderação avançada, slash commands, anti-spam e banco SQLite local.",
       categories: ["Python", "Automação"],
-      tech: ["Python", "Discord API", "Automação"],
+      tech: ["Python", "Discord.py", "Telegram", "SQLite", "FFmpeg"],
       status: "Ativo no GitHub",
       repoUrl: "https://github.com/Juliocesar1704/Hannya_bot",
       fallbackUrl: "https://github.com/Juliocesar1704/Hannya_bot",
       demoUrl: ""
+    },
+    {
+      title: "NexusTech — Infraestrutura de ISP em Docker",
+      description: "Simulação completa de um provedor de internet (ISP) e 3 clientes com redes isoladas em 17 contêineres Docker: PowerDNS, proxy reverso Nginx com TLS 1.2/1.3, e-mail seguro (Postfix/Dovecot), WordPress/MariaDB e validação via GitHub Actions.",
+      categories: ["Redes", "Infra & Segurança"],
+      tech: ["Docker", "Nginx", "PowerDNS", "Postfix/Dovecot", "TLS 1.3", "CI/CD"],
+      status: "Projeto de ASA · GitHub",
+      repoUrl: "https://github.com/Juliocesar1704/Projeto_ASA-2026.1",
+      fallbackUrl: "https://github.com/Juliocesar1704/Projeto_ASA-2026.1",
+      demoUrl: ""
     }
   ],
 
-  // Mostrar automaticamente repositórios públicos recentes via /api/github
-  showGithubFeed: true,
+  // Mantido false para exibir apenas os projetos selecionados acima
+  showGithubFeed: false,
 
   // Tecnologias e ferramentas (todos os ícones locais em imagens/, paleta unificada)
   technologies: [
