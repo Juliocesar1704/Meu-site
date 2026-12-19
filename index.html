@@ -1,117 +1,326 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>JC.Net</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JC.Net — Júlio César | Redes, Programação e Cibersegurança</title>
+  <meta name="description" content="Portfólio de Júlio César (JC), estudante de Redes de Computadores e Técnico em Informática em Natal/RN. Projetos em Python, C, automação e estudos em cibersegurança.">
+  <meta name="author" content="Júlio César">
+  <meta name="theme-color" content="#060910">
+
+  <!-- Open Graph / Redes Sociais -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="JC.Net">
+  <meta property="og:title" content="JC.Net — Júlio César | Redes & Cibersegurança">
+  <meta property="og:description" content="Estudante de Redes de Computadores em Natal/RN. Confira meus projetos em Python, automação e estudos em cibersegurança.">
+  <meta property="og:image" content="imagens/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="JC.Net — Júlio César">
+  <meta name="twitter:description" content="Redes de Computadores, Python, C e Cibersegurança.">
+  <meta name="twitter:image" content="imagens/og-cover.jpg">
+
+  <link rel="icon" type="image/svg+xml" href="imagens/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <main>
-        <!-- Seção de Saudação -->
-        <section id="greets">
-            <div class="cont1">
-                <div class="intro">
-                    <!-- Efeito de animação de entrada -->
-                    <div data-aos="fade-down" class="aos-init aos-animate">
-                        <h1>Olá, Me chamo <span>Júlio César</span>, mas fique a vontade para me chamar de <span>JC</span>.</h1>
-                        <img src="imagens/Eu.png" alt="Banner JC"/>
-                        <p>Estudante de Redes de computadores e aspirante a programador.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo principal</a>
 
-        <!-- Seção sobre mim -->
-        <section id="a-me">
-            <div data-aos="fade-up" class="aos-init">
-                <div class="cont2">
-                    <div class="sobre">
-                        <h2>Sobre mim</h2>
-                        <p>Tenho 20 anos.</p>
-                        <p>Moro em Natal/RN, mais conhecida como a cidade do sol.</p>
-                        <p>🌐Sou formado técnico em informática e graduando em Redes de computadores, atualmente no 4° período.</p>
-                        <p>👨🏻‍💻Estou sempre buscando aprender mais sobre tecnologia, atualmente me aprofundando em programação em Python e C e em estudos na area de cibersegurança a qual pretendo seguir.</p>
-                        <p>Meus hobbies incluem jogar, assistir séries, filmes, animes, ler mangas e aprender novas tecnologias.</p>
-                        <p>Estou sempre aberto a novas oportunidades e desafios, então sinta-se à vontade para entrar em contato!</p>
-                        <p>☕Toda hora é hora do café!</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+  <!-- Cabeçalho / Navegação -->
+  <header class="site-header" id="topo">
+    <div class="container nav-inner">
+      <a href="#inicio" class="brand" id="nav-brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>JC<span class="brand-accent">.Net</span></span>
+      </a>
 
-        <!-- Seção de Projetos -->
-    <section id="prj">
-    <h2>Meus projetos</h2>
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Abrir menu de navegação"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
 
-    <div class="project-grid">
-
-        <!-- Projeto 1 -->
-        <div class="project-item">
-            <h3>Extrator de dados de campos de logs</h3>
-            <p>Programa criado em Python para fazer análises de logs de servidores Apache e Nginx.</p>
-
-            <a href="https://github.com/seuusuario/extrator-logs" target="_blank">
-                Ver repositório
-            </a>
-        </div>
-
-        <!-- Projeto 2 -->
-        <div class="project-item">
-            <h3>Jogo corrida do cubo</h3>
-            <p>Jogo desenvolvido durante o 1º período da faculdade de Redes de Computadores que ainda está em desenvolvimento.</p>
-
-            <a href="https://github.com/seuusuario/jogo-cubo" target="_blank">
-                Ver repositório
-            </a>
-        </div>
-
-        <!-- Projeto 3 -->
-        <div class="project-item">
-            <h3>Bot Hannya</h3>
-            <p>Bot desenvolvido em Python para automatizar tarefas no Discord e futuramente em novas plataformas.</p>
-
-            <a href="https://github.com/Juliocesar1704/Hannya_bot" target="_blank">
-                Ver repositório
-            </a>
-        </div>
-
+      <nav class="nav-menu" id="nav-menu" aria-label="Navegação principal">
+        <a href="#inicio" class="nav-link active">Início</a>
+        <a href="#sobre" class="nav-link">Sobre</a>
+        <a href="#habilidades" class="nav-link">Habilidades</a>
+        <a href="#curriculo" class="nav-link">Trajetória</a>
+        <a href="#projetos" class="nav-link">Projetos</a>
+        <a href="#tecnologias" class="nav-link">Tecnologias</a>
+        <a href="#contato" class="nav-link nav-cta">Contato</a>
+      </nav>
     </div>
-</section>
-        <!-- Seção de Tecnologias e Ferramentas -->
-        <section id="tech">
-            <div data-aos="fade-up" class="aos-init">
-                <h2>Tecnologias e ferramentas de estudo/trabalho</h2>
-                <div class="cont3">
-                    <img alt="Linux" src="imagens/Linux.svg">
-                    <img alt="Windows" src="imagens/Windows.svg">
-                    <img alt="Docker" src="imagens/Docker.svg">
-                    <img alt="VScode" src="imagens/VScode.svg">
-                    <img alt="GitHub" src="imagens/GitHub.svg">
-                    <img alt="Python" src="imagens/Python.svg">
-                    <img alt="JavaScript" src="imagens/JavaScript.svg">
-                    <img alt="HTML5" src="imagens/HTML.svg">
-                    <img alt="CSS3" src="imagens/CSS.svg">
-                    
-                </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- Hero / Saudação -->
+    <section id="inicio" class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="status-pill" id="hero-availability">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Aberto a estágios e oportunidades em TI</span>
+          </div>
+
+          <h1>
+            Olá, me chamo <span class="text-gradient" id="hero-name">Júlio César</span>,
+            pode me chamar de <span class="text-accent" id="hero-nickname">JC</span>.
+          </h1>
+
+          <p class="hero-role" id="hero-role">
+            Estudante de Redes de Computadores e aspirante a programador.
+          </p>
+          <p class="hero-tagline" id="hero-tagline">
+            Redes, automação com Python, programação em C e estudos em cibersegurança.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projetos" class="btn btn-primary">
+              <span>Ver projetos</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#contato" class="btn btn-secondary">Entrar em contato</a>
+            <button type="button" class="btn btn-ghost" id="resume-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M12 18v-6"/><path d="m9 15 3 3 3-3"/></svg>
+              <span>Currículo</span>
+            </button>
+          </div>
+
+          <div class="hero-meta">
+            <span class="meta-chip" id="hero-location">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Natal / RN</span>
+            </span>
+            <span class="meta-chip">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg>
+              <span>Python &amp; C</span>
+            </span>
+            <span class="meta-chip">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <span>Cibersegurança</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="avatar-ring">
+            <img
+              id="hero-avatar"
+              src="imagens/eu.jpg"
+              alt="Foto ilustrada de Júlio César (JC)"
+              width="340"
+              height="340"
+              fetchpriority="high"
+            >
+          </div>
+          <div class="floating-badge badge-top">
+            <span class="mono">$ whoami</span>
+            <strong>jc@redes</strong>
+          </div>
+          <div class="floating-badge badge-bottom">
+            <span class="badge-dot"></span>
+            <span>Linux · Docker · Python</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre mim -->
+    <section id="sobre" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">01 · Perfil</span>
+          <h2>Sobre mim</h2>
+          <p>Um resumo da minha trajetória, interesses e do que estou estudando agora.</p>
+        </div>
+
+        <div class="about-layout">
+          <div class="card about-card reveal" id="about-paragraphs">
+            <p>Tenho 20 anos e moro em Natal/RN — mais conhecida como a cidade do sol.</p>
+            <p>Sou formado técnico em informática e graduando em Redes de Computadores, atualmente no 4º período.</p>
+          </div>
+
+          <div class="highlights-grid reveal" id="about-highlights"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Habilidades -->
+    <section id="habilidades" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">02 · Competências</span>
+          <h2>Habilidades &amp; áreas de foco</h2>
+          <p>Conhecimentos que venho construindo entre a faculdade, o curso técnico e projetos próprios.</p>
+        </div>
+
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- Trajetória & Currículo -->
+    <section id="curriculo" class="section">
+      <div class="container">
+        <div class="section-header section-header-row reveal">
+          <div>
+            <span class="eyebrow">03 · Formação &amp; Currículo</span>
+            <h2>Minha trajetória</h2>
+            <p>Formação acadêmica e estudos contínuos em tecnologia e segurança.</p>
+          </div>
+          <button type="button" class="btn btn-secondary no-print" id="resume-btn-secondary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+            <span>Salvar / imprimir PDF</span>
+          </button>
+        </div>
+
+        <div class="timeline reveal" id="timeline"></div>
+      </div>
+    </section>
+
+    <!-- Projetos -->
+    <section id="projetos" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">04 · Portfólio</span>
+          <h2>Meus projetos</h2>
+          <p>Projetos desenvolvidos para estudo, automação e prática de programação.</p>
+        </div>
+
+        <div class="filter-bar no-print reveal" id="project-filters" role="tablist" aria-label="Filtrar projetos por categoria"></div>
+
+        <div class="project-grid" id="project-grid"></div>
+
+        <!-- Feed dinâmico alimentado pela Serverless Function /api/github -->
+        <div class="github-feed reveal" id="github-feed" hidden>
+          <div class="github-feed-header">
+            <div>
+              <h3>Repositórios recentes no GitHub</h3>
+              <p>Atualizados automaticamente via API serverless na Vercel.</p>
             </div>
-        </section>
+            <a href="https://github.com/Juliocesar1704?tab=repositories" target="_blank" rel="noopener noreferrer" class="text-link">
+              Ver todos no GitHub →
+            </a>
+          </div>
+          <div class="repo-strip" id="github-repos"></div>
+        </div>
+      </div>
+    </section>
 
-    </main>
+    <!-- Tecnologias e Ferramentas -->
+    <section id="tecnologias" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">05 · Stack</span>
+          <h2>Tecnologias e ferramentas</h2>
+          <p>Sistemas, linguagens e utilitários que uso no dia a dia de estudo e desenvolvimento.</p>
+        </div>
 
-    <!-- Rodapé -->
-    <footer>
-        <span>
-            <p>Onde me encontrar</p>
-            <a href="https://wa.me/5584994082394" alt="WhatsApp"><img width="40" height="40" src="imagens/WhatsApp.png" alt="whatsapp"></a>
-            <a href="https://github.com/Juliocesar1704" alt="GitHub" target="_blank"><img width="40" height="40" src="imagens/GH.png" alt="github"></a>
-            <a href="https://www.linkedin.com/in/j%C3%BAlio-c%C3%A9sar-bezerra-da-silva-2360b5326/" alt="Linkedin"><img width="40" height="40" src="imagens/Linkedin.png" alt="linkedin"></a>
-            <a href="mailto:juliocesarb925@gmail.com" alt="E-mail"><img width="40" height="40" src="imagens/Gmail.png" alt="gmail-new"></a>
-            
-        </span>
-        <p>&copy; 2026 Júlio César - Todos os direitos reservados</p>
-    </footer>
+        <div class="tech-grid" id="tech-grid"></div>
+      </div>
+    </section>
 
-    <!-- Interatividade -->
-    <script src="script.js"></script>
+    <!-- Contato -->
+    <section id="contato" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">06 · Vamos conversar</span>
+          <h2>Entre em contato</h2>
+          <p>Aberto a estágios, projetos, freelas de estudo ou troca de ideia sobre redes e segurança.</p>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-info reveal">
+            <div class="contact-card">
+              <h3>Canais diretos</h3>
+              <p>Escolha o canal que preferir ou envie uma mensagem pelo formulário ao lado.</p>
+
+              <div class="contact-links" id="contact-links"></div>
+
+              <div class="copy-email-box">
+                <span id="contact-email-text">juliocesarb925@gmail.com</span>
+                <button type="button" class="btn-copy" id="copy-email-btn">Copiar</button>
+              </div>
+            </div>
+          </div>
+
+          <form class="card contact-form reveal no-print" id="contact-form" novalidate>
+            <h3>Envie uma mensagem</h3>
+
+            <!-- Honeypot anti-spam -->
+            <div class="hp-field" aria-hidden="true">
+              <label for="website">Não preencha este campo</label>
+              <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Nome</label>
+                <input type="text" id="name" name="name" placeholder="Seu nome" required minlength="2" maxlength="80">
+              </div>
+              <div class="form-group">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="voce@exemplo.com" required maxlength="120">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Assunto</label>
+              <input type="text" id="subject" name="subject" placeholder="Ex.: Oportunidade de estágio, projeto..." maxlength="120">
+            </div>
+
+            <div class="form-group">
+              <label for="message">Mensagem</label>
+              <textarea id="message" name="message" rows="5" placeholder="Conte um pouco sobre como posso ajudar..." required minlength="10" maxlength="2000"></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary" id="submit-btn">
+                <span id="submit-label">Enviar mensagem</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+              </button>
+              <span class="form-hint">Protegido por função serverless da Vercel.</span>
+            </div>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-text">JC<span class="brand-accent">.Net</span></span>
+        <p id="footer-copy">© 2026 Júlio César — Todos os direitos reservados.</p>
+      </div>
+
+      <div class="footer-right">
+        <div class="footer-socials" id="footer-socials"></div>
+        <a href="#inicio" class="back-to-top no-print" aria-label="Voltar ao topo">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <noscript>
+    <p class="noscript-note">Ative o JavaScript para aproveitar os filtros de projetos, o feed do GitHub e o formulário de contato.</p>
+  </noscript>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
 </body>
+</html>

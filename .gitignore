@@ -1,0 +1,14 @@
+# Variáveis locais e secrets
+.env
+.env.local
+.env*.local
+
+# Vercel
+.vercel
+
+# Node (caso adicione dependências no futuro)
+node_modules
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
